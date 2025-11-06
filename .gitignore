@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+env/
+
+# Environment variables
+.env
+
+# Google Credentials
+credentials.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradio cache
+gradio_cached_examples/
+flagged/
